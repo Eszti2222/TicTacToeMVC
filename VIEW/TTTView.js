@@ -1,12 +1,18 @@
+import TTTElemView from "./TTTElemView.js";
+
 export default class TTTView {
-    constructor() {
+    #allapotLista=[]
+    szuloElem = "";
+    constructor(lista, szuloElem) {
+        this.#allapotLista=lista;
+        this.szuloElem=szuloElem
         this.megjelenit();
     }
     megjelenit() {
-        megjelenit() {
             for (let index = 0; index < this.#allapotLista.length; index++) {
-                new Elem(this.#allapotLista[index], index, this.szuloElem);
+                new TTTElemView(this.#allapotLista[index], index, this.szuloElem);
             }
-        }
+       
 
     }
+}
