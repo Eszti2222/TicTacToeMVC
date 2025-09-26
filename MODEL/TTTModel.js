@@ -1,8 +1,10 @@
 export default class TTTModel {
     lista = ["-", "-", "-", "-", "-", "-", "-", "-", "-"];
     allapot = "X";
+    VegeVanE
     constructor() {
     }
+
     getLista() {
         return this.lista
     }
@@ -11,11 +13,15 @@ export default class TTTModel {
     }
 
     getVege_van_e() {
-        if (condition) {
-            
-        }
+        return this.VegeVanE
     }
     setAllapot() {
-        return this.allapot=allapot
+        if (this.allapot === 0) {
+            this.lista[index] = "X";
+            this.allapot = 0;
+        } else {
+            this.lista[index] = "O";
+            this.allapot = 1;
+        }
     }
 }
