@@ -1,21 +1,21 @@
 export default class TTTModel {
-        #lista = ["", "", "", "", "", "", "", "", ""];
-        allapot="X";
+    lista = ["-", "-", "-", "-", "-", "-", "-", "-", "-"];
+    allapot = "X";
     constructor() {
     }
-    getLista(){
-
+    getLista() {
+        return this.lista
     }
-    getAllapot(){
-
+    getAllapot() {
+        return this.allapot
     }
-    getAllapot(){
 
+    getVege_van_e() {
+        if (condition) {
+            
+        }
     }
-    getVege_van_e(){
-
-    }
-    setAllapot(){
-
+    setAllapot() {
+        return this.allapot=allapot
     }
 }
